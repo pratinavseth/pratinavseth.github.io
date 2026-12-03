@@ -41,6 +41,32 @@ stages:
 
 loop: Audit, correct in the weights, re-verify. We check every repair for capability loss and side effects before release.
 
+mason:
+  title: "Lexsi Mason: a coding agent for open models"
+  url: "https://lexsi-labs.github.io/Mason/"
+  release: "First public release, v2.0.0, 30 November 2026"
+  role: "I lead Mason and its R&D and product team (10+ members), and wrote most of the agent backend and control plane, the terminal client and the benchmark harness."
+  clients:
+    - Terminal app (macOS, Linux, Windows)
+    - VS Code extension
+    - Python SDK
+    - TypeScript SDK
+  core:
+    name: Mason server
+    what: Agent backend and control plane
+    features:
+      - Recalls project memory at the start of every session
+      - Permission tiers, including approve-every-step
+      - "Done means checked: a turn completes only with its own evidence"
+      - Every step on the record
+  models:
+    - Lexsi-hosted models
+    - Your own open model, on a GPU server or any OpenAI-compatible endpoint such as vLLM
+    - Frontier model APIs
+  bench:
+    name: Benchmark harness
+    what: Compares models and agent harnesses on software-engineering, long-memory and long-horizon tasks.
+
 principles:
   - "**Single-responsibility libraries** that compose through a shared evaluation record, instead of one monolith."
   - "**Internal/public twins:** each library has an internal build for client work and a public release, plus a lightweight studio app for demos."

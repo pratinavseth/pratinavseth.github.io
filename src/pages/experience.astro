@@ -54,6 +54,8 @@ const glance = [
 ];
 const libs = await Promise.all(libraries.map(async (l) => ({ ...l, liveStars: await getStars(l.repo, l.stars) })));
 const byId = new Map(pubs.map((p) => [p.id, p]));
+const gate = systems.stages.find((st) => st.step === 'Evaluate');
+const flowStages = systems.stages.filter((st) => st !== gate);
 for (const st of systems.stages) {
   for (const t of st.tools) {
     if (t.paper && !byId.has(t.paper)) throw new Error(`systems.yaml: tool "${t.name}" links unknown paper id "${t.paper}"`);
@@ -87,26 +89,70 @@ for (const g of experience) {
   <section class="section container" id="systems" aria-labelledby="systems-title">
     <div class="section__head"><h2 id="systems-title">Systems I’ve designed</h2></div>
     <p class="measure" style="font-size:var(--step-1);margin-bottom:var(--space-5)"><strong>{systems.title}.</strong> {systems.summary}</p>
-    <ol class="stack" aria-label="Stack stages, in order">
-      {systems.stages.map((st) => (
-        <li class="stack__stage">
-          <span class="stack__step">{st.step}</span>
-          <p class="stack__what">{st.what}</p>
-          <ul class="stack__tools">
+    <p class="sys__label"><span>01</span> Alignment &amp; safety stack</p>
+    <div class="flow" role="list" aria-label="Stack stages, in order">
+      {flowStages.map((st, i) => (
+        <div class="flow__stage" role="listitem">
+          <span class="flow__n">{String(i + 1).padStart(2, '0')}</span>
+          <h3 class="flow__step">{st.step}</h3>
+          <p class="flow__what">{st.what}</p>
+          <ul class="flow__tools">
             {st.tools.map((t) => {
               const href = t.paper ? `/publications/${t.paper}/` : t.url;
               return (
                 <li>
                   {href ? <a href={href}>{t.name}</a> : <span>{t.name}</span>}
-                  <span class="stack__role">{t.role}</span>
+                  <span class="flow__role">{t.role}</span>
                 </li>
               );
             })}
           </ul>
-        </li>
+        </div>
       ))}
-    </ol>
-    <p class="stack__loop"><span aria-hidden="true">↻</span> {systems.loop}</p>
+      {gate && (
+        <div class="flow__stage flow__gate" role="listitem">
+          <span class="flow__n">{String(flowStages.length + 1).padStart(2, '0')}</span>
+          <h3 class="flow__step">{gate.step}</h3>
+          <p class="flow__what">{gate.what}</p>
+          <ul class="flow__tools">
+            {gate.tools.map((t) => {
+              const href = t.paper ? `/publications/${t.paper}/` : t.url;
+              return (
+                <li>
+                  {href ? <a href={href}>{t.name}</a> : <span>{t.name}</span>}
+                  <span class="flow__role">{t.role}</span>
+                </li>
+              );
+            })}
+          </ul>
+          <p class="flow__ship">Passes: release</p>
+        </div>
+      )}
+      <div class="flow__loop" aria-hidden="true"><span>Fails a safety or capability check: back to inspect and repair</span></div>
+    </div>
+    <p class="flow__note"><span aria-hidden="true">↻</span> {systems.loop}</p>
+
+    <p class="sys__label"><span>02</span> {systems.mason.title}</p>
+    <div class="arch">
+      <div class="arch__box">
+        <h3 class="arch__head">Clients</h3>
+        <ul class="arch__list">{systems.mason.clients.map((x) => <li>{x}</li>)}</ul>
+      </div>
+      <div class="arch__box arch__core">
+        <h3 class="arch__head">{systems.mason.core.name}</h3>
+        <p class="arch__sub">{systems.mason.core.what}</p>
+        <ul class="arch__list">{systems.mason.core.features.map((x) => <li>{x}</li>)}</ul>
+      </div>
+      <div class="arch__box">
+        <h3 class="arch__head">Models</h3>
+        <ul class="arch__list">{systems.mason.models.map((x) => <li>{x}</li>)}</ul>
+      </div>
+      <div class="arch__bench">
+        <h3 class="arch__head">{systems.mason.bench.name}</h3>
+        <p class="arch__sub">{systems.mason.bench.what}</p>
+      </div>
+    </div>
+    <p class="flow__note">{systems.mason.role} <a href={systems.mason.url}>{systems.mason.release}</a>.</p>
     <h3 id="libraries" style="margin:var(--space-6) 0 var(--space-3)">The libraries</h3>
     <div class="lib-grid">{libs.map((l) => <LibraryCard lib={l} />)}</div>
     <div class="areas" style="margin-top:var(--space-5)">
