@@ -36,4 +36,4 @@ If you deploy or buy a compliance system, the cheapest useful test is the one th
 
 <!-- YOUR VOICE: one or two sentences on what you would want a regulator, auditor or product team to do differently. -->
 
-The three papers are [What Do Compliance Detectors Read?](/publications/what-do-compliance-detectors-read/) (TAE Workshop, NeurIPS 2026), [Verdict Without the Rule](/publications/verdict-without-the-rule/) (NLLP Workshop, EMNLP 2026) and [Cited but Not Consulted](/publications/cited-but-not-consulted/) (NLLP Workshop, EMNLP 2026 and TAE Workshop, NeurIPS 2026). A fourth, [Evaluating Rule Adherence in Language Model Compliance Detection](/publications/evaluating-rule-adherence/), is under review.
+The three papers are [What Do Compliance Detectors Read?](/publications/what-do-compliance-detectors-read/) (TAE Workshop, NeurIPS 2026), [Verdict Without the Rule](/publications/verdict-without-the-rule/) (NLLP Workshop, EMNLP 2026) and [Cited but Not Consulted](/publications/cited-but-not-consulted/) (NLLP Workshop, EMNLP 2026 and TAE Workshop, NeurIPS 2026).

@@ -8,11 +8,17 @@ honors:
   - date: "2023.02"
     text: "One of 11 undergraduates selected as an [AAAI Undergraduate Consortium Scholar 2023](https://aaai-uc.github.io/2023_scholars.html), with a $2,000 travel grant to present at AAAI-23 in Washington D.C."
   - date: "2023.01"
+    text: "Invited as one of 35 students (including MS and PhD students) to the **MSR India & UPenn Workshop on Trustworthy AI**."
+  - date: "2023.01"
     text: "MAHE Undergraduate Research Grant (₹10,000) for *Explainable & Trustworthy Skin Lesion Classification*, under Dr. Abhilash K. Pai."
   - date: "2022.06"
     text: "**Top 10 team** of 1,000+ submissions, Bajaj Finserv HackRx 3.0 Hackathon."
   - date: "2022"
     text: "**5th of 134 teams**, 13th International Cyber Security Data Mining Competition."
+  - date: "2021.07"
+    text: "**1st place**, IEEE SB Manipal Machine Learning Challenge (Techno Colosseum)."
+  - date: "2021.07"
+    text: "**3rd place**, Enigma Hackathon (Prometheus X, IECSE Manipal)."
 
 education:
   - date: "2020.10 – 2024.07"
@@ -42,6 +48,9 @@ service:
     - NLP4PI Workshop (EMNLP 2026)
     - System Demonstrations Track (EMNLP 2026)
     - Actionable Interpretability Workshop (COLM 2026)
+    - AI for Good Workshop (NeurIPS 2026)
+    - GlobalSouth AI Workshop (NeurIPS 2026)
+    - LCFM Workshop (NeurIPS 2026)
   workshopsEarlier:
     - Actionable Interpretability Workshop (ICML 2025)
     - RegML Workshop (NeurIPS 2025)

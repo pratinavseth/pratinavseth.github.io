@@ -6,7 +6,7 @@ draft: false
 tags: [journey, AI safety, career, talks]
 ---
 
-On 15 November 2026 I gave a spotlight talk at AI Safety India with this title. This is the written version, with the slides that carry the story. It has four parts: how I started doing research as a student, how I got into AI safety research, the open-source safety tools my team built, and how you can get started.
+On 15 November 2026 I gave a spotlight talk at AI Safety India with this title. This is the written version, with the slides that carry the story. It has four parts: how I started doing research as a student, how I got into AI safety research, the public safety tools my team built, and how you can get started.
 
 ![Six years on one line, from joining Mars Rover Manipal as a trainee in 2020 to leading the AI Safety & Alignment team in 2026](../../assets/images/talks/ai-safety-india-03-six-years.jpg)
 
@@ -65,7 +65,7 @@ Safety set once is not inherited by the next version. Domain training erodes ref
 
 ![The Lexsi Alignment and Safety Stack: build once with CuratorKIT and AlignTune, then loop AuditKIT, CircuitKIT and SafeTune, with AgentTune extending it to agents](../../assets/images/talks/ai-safety-india-22-safety-stack.jpg)
 
-That is the open-source stack from the talk. You build once: CuratorKIT prepares traceable data and AlignTune aligns the model. Then you loop: AuditKIT finds the failure, CircuitKIT locates it, SafeTune repairs it, and AuditKIT re-tests, again after every quantise or prune. Provenance, checkpoint, evaluation, attack record, intervention and utility travel with the model as one record. AgentTune extends the same stack to tool-using agents. There is more on how it fits together on the [Experience page](/experience/#systems).
+That is the public stack from the talk. You build once: CuratorKIT prepares traceable data and AlignTune aligns the model. Then you loop: AuditKIT finds the failure, CircuitKIT locates it, SafeTune repairs it, and AuditKIT re-tests, again after every quantise or prune. Provenance, checkpoint, evaluation, attack record, intervention and utility travel with the model as one record. AgentTune extends the same stack to tool-using agents. There is more on how it fits together on the [Experience page](/experience/#systems).
 
 One result I would highlight is [C-ΔΘ](/publications/c-delta-theta/): on Gemma-3-4B, refusal of harmful crime prompts went from 35% to 91% while benign refusals stayed at 3%, whereas activation steering matched it only by refusing 68% of benign requests. And one warning: [The Off-Switch Failure](/publications/the-off-switch-failure/) shows that a model that has collapsed refuses everything, so a safety metric scores it as excellent. Always measure capability next to safety.
 

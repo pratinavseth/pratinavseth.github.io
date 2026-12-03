@@ -1,6 +1,8 @@
 # Libraries & tools. Star counts are fetched from GitHub at build time using `repo`;
 # `stars` is only the fallback used when the GitHub API can't be reached.
-# `paper` links to an id in publications.yaml. `logo` is relative to src/assets/images/ (omit to show the name in type). `oss: true` counts toward the "open-source libraries" stat.
+# `paper` links to an id in publications.yaml. `logo` is relative to src/assets/images/ (omit to show the name in type). `oss` is legacy and unused: every library counts toward the library stat.
+# Licenses (owner, 4 Dec 2026): TabTune and AlignTune are MIT; SafeTune, CircuitKIT, CuratorKIT, AuditKIT and AgentTune
+# are source-available (Lexsi Labs Source Available License). Never call the safety libraries "open-source".
 
 - name: TabTune
   logo: logos/tabtune.png
@@ -9,7 +11,7 @@
   stars: 146
   oss: true
   role: Designed & built v1, then mentored
-  description: Unified inference, fine-tuning and benchmarking for tabular foundation models (21 models in 7 architecture families).
+  description: MIT-licensed. Unified inference, fine-tuning and benchmarking for tabular foundation models (21 models in 7 architecture families).
 - name: AlignTune
   logo: logos/aligntune.png
   repo: Lexsi-Labs/aligntune
@@ -17,7 +19,7 @@
   stars: 49
   oss: true
   role: Led & built; design lead & mentor
-  description: Modular post-training toolkit for SFT, DPO, GRPO and RLHF with interchangeable backends; runs production alignment work in BFSI, legal and healthcare.
+  description: MIT-licensed modular post-training toolkit for SFT, DPO, GRPO and RLHF with interchangeable backends; runs production alignment work in BFSI, legal and healthcare.
 - name: CuratorKIT
   logo: logos/curatorkit.png
   repo: Lexsi-Labs/CuratorKIT
@@ -25,7 +27,7 @@
   stars: 38
   oss: true
   role: Designed & mentored
-  description: Provenance-grounded data curation and synthetic generation for LLM post-training.
+  description: Source-available, provenance-grounded data curation and synthetic generation for LLM post-training.
 - name: DLBacktrace v2
   repo: Lexsi-Labs/DLBacktrace
   paper: dlbacktrace-v2
@@ -40,7 +42,7 @@
   stars: 32
   oss: true
   role: Led & built
-  description: Circuit discovery, evaluation and application toolkit for mechanistic interpretability.
+  description: Source-available circuit discovery, evaluation and application toolkit for mechanistic interpretability.
 - name: SafeTune
   logo: logos/safetune.png
   repo: Lexsi-Labs/SafeTune
@@ -48,7 +50,7 @@
   stars: 24
   oss: true
   role: Led & built
-  description: Audits and repairs safety drift in fine-tuned LLMs.
+  description: Source-available library that audits and repairs safety drift in fine-tuned LLMs.
 - name: xai_evals
   repo: Lexsi-Labs/xai_evals
   paper: xai-evals

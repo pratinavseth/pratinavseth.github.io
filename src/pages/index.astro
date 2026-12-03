@@ -29,7 +29,7 @@ const bios = [
 ];
 
 const journey = [
-  { date: '2020–24', org: 'Mars Rover Manipal', what: 'Trainee to senior researcher leading the AI Research Wing; mentored 10+ undergraduates' },
+  { date: '2021–23', org: 'Mars Rover Manipal', what: 'Trainee to senior researcher; co-led the AI Research Wing and mentored 10+ undergraduates' },
   { date: '2022–23', org: 'IIT Kharagpur', what: 'Medical image analysis and explainable AI for chest radiographs, KLIV Lab' },
   { date: '2023', org: 'Bosch Research', what: 'Generative data augmentation for autonomous-driving perception' },
   { date: '2024', org: 'Mila, Rolnick Lab', what: 'Geospatial climate AI; Alberta Wells Dataset (first author, ICML 2025)' },
@@ -56,7 +56,7 @@ const focus = {
     {
       title: 'Agents & evaluation',
       text: 'Train tool-using agents, test that safety holds when they act, and keep one auditable record of every change.',
-      links: [['AgentTune', 'agenttune'], ['AuditKIT', 'auditkit'], ['LegalSearchGym', 'legalsearchgym'], ['Off-Switch Failure', 'the-off-switch-failure']],
+      links: [['AgentTune', 'agenttune'], ['AuditKIT', 'auditkit'], ['Mask the Passages', 'mask-the-passages'], ['Off-Switch Failure', 'the-off-switch-failure']],
       href: `/publications/?area=${encodeURIComponent('Agents & Evaluation')}`,
     },
     {
@@ -94,7 +94,7 @@ const earlierAreas = [
   {
     area: 'Vision & Super-Resolution',
     title: 'Vision & super-resolution',
-    text: 'Guided thermal super-resolution with Laplacian and contrastive fusion networks, from a CVPR workshop to Nature Scientific Reports.',
+    text: 'Guided thermal super-resolution with Laplacian and contrastive fusion networks, from a CVPR workshop to Scientific Reports.',
     highlights: ['lapgsr', 'corefusion'],
   },
   {
@@ -132,7 +132,7 @@ const libRows = await Promise.all(
   libraries.map(async (l) => ({ ...l, liveStars: await getStars(l.repo, l.stars) })),
 );
 
-const recentCutoff = 11; // the five 2026 acceptances + latest news
+const recentCutoff = 14; // the five 2026 acceptances + latest news
 const recent = news.slice(0, recentCutoff);
 const earlier = news.slice(recentCutoff);
 
@@ -157,7 +157,7 @@ const faqs = [
   },
   {
     q: 'Where has he published?',
-    a: `${stats.papersLabel} papers, ${stats.peerReviewed} of them peer-reviewed, at venues including ICML, ACL, EMNLP, WWW, MIDL and Nature Scientific Reports, with ${stats.citationsRounded} citations on Google Scholar.`,
+    a: `${stats.papersLabel} papers, ${stats.peerReviewed} of them peer-reviewed, at venues including ICML, ACL, EMNLP, WWW, MIDL and Scientific Reports, with ${stats.citationsRounded} citations on Google Scholar.`,
   },
   {
     q: 'How can I contact him?',

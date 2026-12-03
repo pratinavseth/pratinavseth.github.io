@@ -116,18 +116,20 @@ talks:
   - year: 2026
     items:
       - date: "2026.11"
-        text: "**AI Safety India Spotlight, 15 November:** *How I Got Into AI Safety Research*. [Written version](/writing/how-i-got-into-ai-safety/)."
+        text: "**[AI Safety India Spotlight](https://www.aisafetyindia.org/events/ai-safety-india-spotlight-how-i-got-into-ai-safety-research-with-pratinav-seth), 15 November:** *How I Got Into AI Safety Research*, online, 122 attendees. [Written version](/writing/how-i-got-into-ai-safety/)."
   - year: 2025
     items:
       - date: "2025.12"
         text: "**EurIPS Spotlight Talk:** *Interpretability as Alignment: Making Internal Understanding a Design Principle*, EurIPS Workshop on Private AI Governance, Copenhagen, with Aadit Sengupta"
-      - text: "**Lexsi Labs webinar (then AryaXAI Alignment Lab):** *Inside the Black Box: Interpreting LLMs with DL-Backtrace*"
-      - text: "**Lexsi Labs webinar (then AryaXAI Alignment Lab):** *Beyond Explainability: Evaluating XAI Methods with Confidence Using xai_evals*"
-      - text: "**Paper podcast:** *Interpretability-Aware Pruning in Medical Imagery*"
+      - date: "2025.07"
+        text: "**Lexsi Labs webinar (then AryaXAI Alignment Labs):** [*Beyond Explainability: Evaluating XAI Methods with Confidence Using xai_evals*](https://luma.com/jooesd9i)"
+      - date: "2025.06"
+        text: "**Lexsi Labs webinar (then AryaXAI Alignment Labs):** [*Inside the Black Box: Interpreting LLMs with DL-Backtrace (DLB)*](https://luma.com/0679uw2s)"
+      - text: "**Paper podcast:** [*Inside the Research: Interpretability-Aware Pruning for Efficient Medical Image Analysis*](https://www.audible.com/podcast/Inside-the-Research-Interpretability-Aware-Pruning-for-Efficient-Medical-Image-Analysis/B0FK2LW3BB), AryaXAI AI Broadcast Series"
   - year: 2024
     items:
-      - date: "2024.10"
-        text: "**SSI Club AI Paper-Fest:** talk on DL-Backtrace, online"
+      - date: "2024.11"
+        text: "**SSI Club AI Paper-Fest:** talk on DL-Backtrace, online, 14 November"
       - date: "2024.03"
         text: "**Introduction to Research**, ACM-W Manipal Chapter"
       - date: "2024.02"
@@ -138,12 +140,14 @@ talks:
         text: "**Research as an Undergrad**, ACM-W Manipal Chapter"
 
 industry:
+  - date: "2026.12"
+    text: "**[Primary](https://theprimary.com/ai-tech/2026-12-03/fine-tuning-safety-drift-safetune):** interviewed as lead author of SafeTune, in *Ordinary fine-tuning silently strips language models of safety guardrails* (3 December 2026)."
   - date: "2026.11"
-    text: "**[Lexsi AI Safety & Alignment Hackathon](https://hackathon.lexsi.ai/):** ran the technical side of the hackathon, run with Cohere Labs and Hugging Face (November 2026, 400+ submissions, $30,000+ in prizes and credits)."
+    text: "**[Lexsi AI Safety & Alignment Hackathon](https://hackathon.lexsi.ai/):** ran the technical side of the hackathon, run with Cohere Labs and Hugging Face (November 2026): 2,023 participants from 83 countries, 1,745 registrations, 369 submissions (all released openly, as 369 model and dataset collections on Hugging Face), 43 full papers, 20 finalists and 5 winners, on about 7,000 GPU-hours."
   - date: "2026.10"
     text: "**Hindustan Times Brunch:** shared perspectives with [Vinay Kumar Sankarapu](https://www.linkedin.com/in/vinaykumar123/) on AI sycophancy and why chatbots can sound confident even when they are wrong, in [Taranna Khetpal's feature](https://www.hindustantimes.com/lifestyle/brunch/too-chatty-gpt-why-ai-should-talk-less-and-just-give-us-the-info-we-need-101791477133262.html)."
   - date: "2026.02"
-    text: "**India AI Impact Summit 2026**, Bharat Mandapam, New Delhi, representing Lexsi Labs. Attended AI Safety Connect Day (International Association for Safe and Ethical AI); joined The Dialogue's closed-door roundtable *Powering the AI Frontier: Building India's Compute, Infrastructure, and Trust Backbone for Inclusive AI Growth*; presented Lexsi Labs' work on alignment, interpretability-driven safety and open-source toolkits."
+    text: "**India AI Impact Summit 2026**, Bharat Mandapam, New Delhi, representing Lexsi Labs. Attended AI Safety Connect Day (International Association for Safe and Ethical AI); joined The Dialogue's closed-door roundtable *Powering the AI Frontier: Building India's Compute, Infrastructure, and Trust Backbone for Inclusive AI Growth*; presented Lexsi Labs' work on alignment, interpretability-driven safety and public toolkits; co-hosted [*AGI Talks: A night with AI researchers*](https://luma.com/tzuuls6u) with Vinay Kumar Sankarapu and Aditya Tanna."
   - date: "2026.02"
     text: "**PyTorch Day Bangalore 2026**"
   - date: "2025.12"
