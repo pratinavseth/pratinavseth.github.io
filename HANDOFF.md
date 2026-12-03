@@ -115,3 +115,5 @@ The Overleaf CV project (`bib/*.bib`, `notes/papers-status.md`, `notes/website-u
 - **The antislop skills** need `skills/remove-ai-slop/references/` inside each installed skill folder, or the counter silently finds nothing.
 - **The portable Node folder in a session scratchpad can be cleaned mid-session** (npm's files disappear, `node.exe` stays). `node node_modules/astro/bin/astro.mjs build` still works without npm.
 - **`bibtex` must run on every multibib group** (`for a in $(grep -l bibdata *.aux)`), not just `resume.aux`, or the full CV builds with 60+ undefined citations.
+
+- 4 Dec 2026: favicons and app icons are now a PS monogram (white Archivo Black on hazard red #e61919, square), not the face crop, at the owner's request (generator: make_icons.py in the session scratchpad; 16/32/48 ico, 16/32 png, 180 apple-touch, 192/512 android).
